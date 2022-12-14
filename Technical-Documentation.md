@@ -1,6 +1,4 @@
-<!-- Technical Documentation -->
-
-# What is this about?
+# ❔ What is this about?
 
 This wiki contains information about the project setup, hardware chosen, software decisions, and other design choices that I made according with the challenges I've come across while working on this project.
 
