@@ -21,7 +21,7 @@ This wiki contains information about the project setup, hardware chosen, softwar
 ⚙️ 104pF ceramic capacitor - 1\
 ⚙️ Wires - lots of them :)
 
-## Interesting electrical connections
+## 💡 Interesting electrical connections
 
 To play game sounds I use a buzzer. I placed a potentiometer between the arduino output and the buzzer to obtain variable sound volume. I also placed a 100Ω resistor because I thought it was too loud to minimize it's output volume.
 
