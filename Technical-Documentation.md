@@ -85,7 +85,7 @@ The song details are defined in a separate file `song.h`. The main idea here was
 
 If you want to see more details on the methods created and used you can check the source code, I've created documentation for almost each function :)
 
-## ⚔️ Challenges encountered
+# ⚔️ Challenges encountered
 
 The main challenge was to fit all the code in the restrictive hardware. The Arduino UNO has 2KB Ram, 1KB EEPROM & 32KB Flash Memory. The fact that I needed to use multiple strings for the messages was quite difficult to achieve since I was using the rest of the memory for the game logic. I achieved to use lots of message strings when I learned how to save them in the Flash and print them on the LCD. This also permitted me to do more logic splitting in their respective functions (although not really the at the maximum level of logic splitting I wanted, but right know the code looks quite good).
 
